@@ -1,0 +1,49 @@
+# Local environment
+.venv/
+env/
+venv/
+
+# Gradio local outputs
+flagged/
+
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data folders
+data/
+dataset/
+datasets/
+
+# Training outputs
+outputs/
+runs/
+wandb/
+logs/
+
+# Model/checkpoint folders
+model/
+models/
+checkpoint/
+checkpoints/
+
+# Model/checkpoint files
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
